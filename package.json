@@ -1,0 +1,31 @@
+{
+  "name": "orpheus-short",
+  "version": "1.0.0",
+  "description": "Orpheus and Eurydice's One Rule - cartoon 3D short",
+  "scripts": {
+    "build": "remotion build",
+    "dev": "remotion studio",
+    "render": "remotion render src/index.tsx OrpheusShort out/orpheus/video.mp4 --codec h264 --crf 16 --scale 1.3333",
+    "stills": "node scripts/bridge-stills.mjs out/orpheus/x_ 100,400 0.5"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.15.19",
+    "@react-three/postprocessing": "2.15.12",
+    "@remotion/three": "4.0.167",
+    "edge-tts": "^1.0.1",
+    "postprocessing": "6.35.3",
+    "puppeteer": "^22.15.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "remotion": "4.0.167",
+    "three": "0.160.1"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.167",
+    "@remotion/eslint-config": "4.0.167",
+    "@types/react": "18.2.48",
+    "@types/react-dom": "18.2.18",
+    "@types/three": "0.160.0",
+    "typescript": "5.3.3"
+  }
+}
